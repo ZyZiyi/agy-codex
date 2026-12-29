@@ -1,0 +1,43 @@
+# Dependencies, generated UI and local release archives
+node_modules/
+/ui/dist/
+/release/
+coverage/
+.npm/
+*.tgz
+*.zip
+
+# Local Codex / Antigravity runtime state, including custom PLUGIN_DATA
+.codex/
+.codex-bridge/
+.gemini/
+.agt/
+plugin_data/
+plugin-data/
+mailboxes/
+sessions.json
+threads.json
+http-bridge.json
+listener-*.json
+*.jsonl
+*.sqlite*
+*.db
+*.db-*
+*.log
+.tmp-*.json
+*.tmp-*
+
+# Local settings and credentials
+.env
+.env.*
+.npmrc
+auth.json
+credentials.json
+*.key
+*.pem
+*.pfx
+*.p12
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

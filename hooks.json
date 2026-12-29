@@ -1,0 +1,11 @@
+{
+  "agy-codex-mode": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node scripts/commander-hook.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

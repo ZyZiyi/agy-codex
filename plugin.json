@@ -1,0 +1,11 @@
+{
+  "name": "agy-codex",
+  "displayName": "agy-codex",
+  "description": "在 Antigravity 中按对话绑定 Codex Desktop 线程，批量派发任务、查看进度并接收最终回复。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 agy-codex 面板绑定一个或多个 Codex 线程",
+    "把当前需求拆解并并发派发给已绑定的多个 Codex 线程，你负责审查验收",
+    "退出指挥模式并汇报所有 Codex 线程的当前进度"
+  ]
+}
